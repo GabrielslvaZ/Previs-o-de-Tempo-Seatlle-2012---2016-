@@ -1,4 +1,4 @@
-# Previsão de tempo Seattle (RNN)
+# Previsão de tempo Seatlle (RNN)
 
 ## Sumário
 
