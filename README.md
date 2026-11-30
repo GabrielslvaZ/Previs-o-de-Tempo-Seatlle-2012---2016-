@@ -1,4 +1,4 @@
-# Previsão da temperatura máxima (RNN)
+# Previsão de tempo Seattle (RNN)
 
 ## Sumário
 
