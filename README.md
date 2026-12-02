@@ -28,6 +28,7 @@ O trabalho segue um fluxo completo de aprendizado de máquina: preparação e no
 - Gabriel Silva dos Santos
 - José Guilherme Teixeira Alves
 - José Rafael Oliveira Palmeira de Souza
+- Friederich Nsietzsche Melo dos Santos
 
 ## 3. Estrutura do repositório
 
